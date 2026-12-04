@@ -1,0 +1,38 @@
+import json
+
+test_cases = [
+    {
+        "id": "test_001",
+        "question": "What is machine learning?",
+        "expected_keywords": ["learn", "patterns", "data"]
+    },
+    {
+        "id": "test_002",
+        "question": "What is deep learning?",
+        "expected_keywords": ["subset", "machine learning", "neural networks"]
+    },
+    {
+        "id": "test_003",
+        "question": "What does RAG stand for?",
+        "expected_keywords": [
+            "retrieval",
+            "augmented",
+            "generation"
+        ]
+    },
+    {
+        "id": "test_004",
+        "question": "What are embeddings?",
+        "expected_keywords": ["numerical", "vectors", "text"]
+    },
+    {
+        "id": "test_005",
+        "question": "Who invented Python?",
+        "expected_keywords": []
+    }
+]
+
+with open("test_cases.json", "w", encoding="utf-8") as file:
+    json.dump(test_cases, file, indent=4)
+
+print("Test dataset created.")
