@@ -1,0 +1,9 @@
+openai
+python-dotenv
+chromadb
+pypdf
+fastapi
+uvicorn
+pydantic
+requests
+pytest
